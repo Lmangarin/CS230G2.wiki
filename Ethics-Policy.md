@@ -1,6 +1,6 @@
-## Ethics Policy
+# Ethics Policy
 
-# Core Principles
+## Core Principles
 As a responsible and dedicated organization, we pledge to uphold the following principles:
 
 * Commitment to Excellence: Our clients deserve nothing less than the best. We are dedicated to providing specialized diet food with precision and care, ensuring our services cater to their unique medical needs. We refuse to compromise on quality and timeliness.
