@@ -14,3 +14,17 @@ As a responsible and dedicated organization, we pledge to uphold the following p
 * Integrity: We value honesty and ethical conduct in all our business dealings. Our company is built on a foundation of trust and commitment to doing what's right for our clients.
 
 By adhering to these core principles, we at NutriDrone can continually improve and grow as an organization, offering exceptional services to those who rely on us. Straying from these values would compromise our ability to foster meaningful relationships with our clients and deliver the specialized diet food they require. At NutriDrone, our ultimate goal is to be a reliable and respected company that empowers clients to manage their health through quality nutrition and innovative delivery solutions.
+
+## Board Members
+
+
+Dr. Katz is the founding director of the Yale-Griffin Prevention Research Center and has published numerous articles and books on nutrition, diet, and preventive medicine. He is a prominent speaker at national and international conferences and has been featured on various media outlets as a nutrition expert. His extensive knowledge and experience make him a valuable addition to our organization focused on health and nutrition. As a board member, Dr. Katz will provide invaluable guidance to our team, helping to ensure that NutriDrone continues to offer innovative and effective specialized diet food delivery solutions tailored to the unique medical needs of our clients.
+
+One leading technology and drone specialist is Dr. Raffaello D'Andrea, who has made significant contributions to the fields of robotics, automation, and drone technology. Dr. D'Andrea is a co-founder of Kiva Systems (now Amazon Robotics), which revolutionized warehouse automation with their robotic fulfillment systems. He is also a co-founder of Verity Studios, a company that specializes in autonomous indoor drones for live events and entertainment. 
+
+Dr. D'Andrea is a professor at the Swiss Federal Institute of Technology (ETH Zurich) and has been involved in numerous cutting-edge research projects in robotics and drone technology. His work includes the development of advanced control systems, optimization algorithms, and drone swarming technologies. Dr. D'Andrea's expertise in robotics, drone technology, and automation makes him a valuable addition to our organizations seeking to incorporate innovative drone solutions into our operations. 
+
+A leading expert in supply chain and logistics is Dr. Hau L. Lee, who is widely recognized for his contributions to global supply chain management, risk management, and value chain innovation. Dr. Lee is the Thoma Professor of Operations, Information, and Technology at the Stanford Graduate School of Business and co-director of the Value Chain Innovation Initiative at Stanford University.
+
+Dr. Lee has worked with numerous organizations, providing consultation and guidance on supply chain strategy, logistics, and distribution network design. He has also published extensively on supply chain management and logistics in various academic journals, and his research has been widely cited by industry professionals. With Dr. Hau L. Lee's expertise on our board, NutriDrone is better positioned to navigate the complexities of the supply chain and logistics industry.
+
