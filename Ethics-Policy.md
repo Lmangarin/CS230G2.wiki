@@ -15,7 +15,7 @@ As a responsible and dedicated organization, we pledge to uphold the following p
 
 By adhering to these core principles, we at NutriDrone can continually improve and grow as an organization, offering exceptional services to those who rely on us. Straying from these values would compromise our ability to foster meaningful relationships with our clients and deliver the specialized diet food they require. At NutriDrone, our ultimate goal is to be a reliable and respected company that empowers clients to manage their health through quality nutrition and innovative delivery solutions.
 
-## Board Members
+# Board Members
 
 
 Dr. Katz is the founding director of the Yale-Griffin Prevention Research Center and has published numerous articles and books on nutrition, diet, and preventive medicine. He is a prominent speaker at national and international conferences and has been featured on various media outlets as a nutrition expert. His extensive knowledge and experience make him a valuable addition to our organization focused on health and nutrition. As a board member, Dr. Katz will provide invaluable guidance to our team, helping to ensure that NutriDrone continues to offer innovative and effective specialized diet food delivery solutions tailored to the unique medical needs of our clients.
