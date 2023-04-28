@@ -29,8 +29,8 @@
 
    ***What do you fear?***
 
-We are aware of the challenges and risks that comes with running a business like NutriDrone. 
-> Which is why we fear not living up to our customers' expectation and failing to deliver high quality
+>We are aware of the challenges and risks that comes with running a business like NutriDrone. 
+ Which is why we fear not living up to our customers' expectation and failing to deliver high quality
       service that we strive for. We also want to avoid stagnancy and complacency, which is why to counter 
       this we are driven to continuously adapt and evolve to stay relevant and meet our customers' needs.
     
