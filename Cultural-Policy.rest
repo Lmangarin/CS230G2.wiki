@@ -1,6 +1,7 @@
 **Core Values**
 
    `How do you want to be thought off?`
+
       As a company that values teamwork, we want to be thought of as an organization that values 
       collaboration and cooperation among our employees. 
       We want to be known for our ability to work together effectively 
@@ -8,19 +9,19 @@
       and supportive work environment.
 
   `What are the details of the core values of the company?` [Core Value: Team work]
-     To support this core value, we have policies and practices in place to facilitate collaboration 
-     such as regular team meetings, team building activities, and recognition for team achievements. 
-     We also promote open communication and the sharing of ideas and resources among our employees.
+         To support this core value, we have policies and practices in place to facilitate collaboration 
+         such as regular team meetings, team building activities, and recognition for team achievements. 
+         We also promote open communication and the sharing of ideas and resources among our employees.
 
 **Motivation**
 
    `What do you love?`
-      At NutriDrone company, we are driven by passion for innovation and making positive impact. 
-      We love to engage and create solutions that can help and possibly solve real world problems.
-      Our team is dedicated in delivering high-quiality products and services that meet the needs
-      and expectation of our customers using cutting-edge technology and a customer-centric approach.
-      We believe that by providing fast, efficient, and contactless delivery services, we can improve
-      people's lives and contribute to a healthier and more sustainable future.
+       At NutriDrone company, we are driven by passion for innovation and making positive impact. 
+       We love to engage and create solutions that can help and possibly solve real world problems.
+       Our team is dedicated in delivering high-quiality products and services that meet the needs
+       and expectation of our customers using cutting-edge technology and a customer-centric approach.
+       We believe that by providing fast, efficient, and contactless delivery services, we can improve
+       people's lives and contribute to a healthier and more sustainable future.
 
    `What do you fear?`
       We are aware of the challenges and risks that comes with running a business like NutriDrone. 
@@ -30,6 +31,7 @@
     
 **Summary**
 
+     `in 6 words or less the company's culture`
       1. Teamwork
       2. Open Communication
       3. Innovation
