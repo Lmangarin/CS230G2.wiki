@@ -1,4 +1,4 @@
-**Core Values**
+# **Core Values**
 
   `How do you want to be thought off?`
 
@@ -14,7 +14,7 @@
          such as regular team meetings, team building activities, and recognition for team achievements. 
          We also promote open communication and the sharing of ideas and resources among our employees.
 
-**Motivation**
+## **Motivation**
 
    `What do you love?`
 
@@ -32,7 +32,7 @@
       service that we strive for. We also want to avoid stagnancy and complacency, which is why to counter 
       this we are driven to continously adapt and evolve to stay relevant and meet our customers' needs.
     
-**Summary**
+### **Summary**
 
      `in 6 words or less the company's culture`
 
