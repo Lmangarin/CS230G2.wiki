@@ -2,7 +2,7 @@
  
 ## Core Values
 
-  ***How do you want to be thought off?***
+  ***How do you want to be thought of?***
 
 >  As a company that values teamwork, we want to be thought of as an organization that values 
    collaboration and cooperation among our employees. 
