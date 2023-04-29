@@ -13,4 +13,4 @@ Expected Outcome: We expect to see a significant reduction in carbon emissions w
 
 **Prototype**
 
-Our prototype drone lightweight materials to be able to fly, so using materials like foam, balsa wood, or plastic can be a good option to create a cheap prototype. These materials can be easily cut and shaped using basic hand tools and do not require advanced machining processes. Additionally, they are relatively inexpensive and readily available in most hardware stores.
+Our prototype drone uses lightweight materials to be able to fly, so using materials like foam, balsa wood, or plastic can be a good option to create a cheap prototype. These materials can be easily cut and shaped using basic hand tools and do not require advanced machining processes. Additionally, they are relatively inexpensive and readily available in most hardware stores.
