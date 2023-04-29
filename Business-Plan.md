@@ -151,6 +151,18 @@ Being a computer science graduate from California State University of East Bay. 
         <td>
             <b>Tony Huang</b> is one of the four cofounders of NutriDrone, a leading food delivery startup that leverages drone technology to provide fast and efficient delivery to customers. With a background in computer science and extensive customer service experience, Tony has been instrumental in driving the growth of Nutridrone since its inception. Tony earned his Bachelor of Science in Computer Science from California State University, East Bay, where he developed a deep understanding of programming and software development.
 
-     
+**Our Competition**
+
+Amazon Prime Air and NutriDrone are two companies that are involved in the delivery of products using unmanned aerial vehicles (UAVs), commonly known as drones. While both companies share some similarities in their delivery model, there are also some differences in their approach. Amazon Prime Air is a delivery service offered by Amazon that uses drones to deliver packages to customers. The company has been testing its delivery service since 2013 and has made significant progress in the development of its drones. The drones used by Amazon Prime Air are designed to fly at altitudes of up to 400 feet and carry packages weighing up to five pounds. Amazon aims to use its delivery service to offer same-day delivery to customers, thereby reducing delivery times and improving customer satisfaction.
+NutriDrone, on the other hand, is a startup company that delivers food supplements and meal kits through drones. The company aims to offer a fast, convenient, and reliable delivery service to its customers. NutriDrone's drones are designed to carry small packages weighing up to two pounds and fly at low altitudes to ensure the safety of people and property.
+When comparing Amazon Prime Air and NutriDrone, there are several areas in which NutriDrone has the potential to be better:
+1. Target market: Amazon Prime Air aims to deliver a wide range of products to customers, including electronics, books, and other items available on Amazon. In contrast, NutriDrone is focused solely on delivering food supplements and meal kits. This focus allows NutriDrone to optimize its delivery service for a specific
+market and provide a more tailored experience for its
+customers.
+2. Delivery time: Amazon Prime Air aims to deliver
+packages within 30 minutes of placing an order, while NutriDrone aims to deliver food supplements and meal kits within 15 minutes. NutriDrone's shorter delivery time can provide a significant advantage in the highly competitive food delivery market, where customers value speed and convenience.
+3.Environmental impact: Amazon Prime Air's delivery service may have a significant environmental impact due to the large number of drones it intends to operate. In contrast, NutriDrone's smaller drones and more targeted approach to delivery may result in a lower carbon footprint.
+4. Cost: Amazon Prime Air's delivery service is likely to be more expensive due to the high cost of developing and maintaining its drones. In contrast, NutriDrone can utilize smaller and less expensive drones, which can help keep costs low and provide a more affordable delivery service to customers.
+In conclusion, while both Amazon Prime Air and NutriDrone are involved in the delivery of products using drones, there are some differences in their approach. NutriDrone's focus on a specific market, shorter delivery time, lower environmental impact, and lower cost gives it the potential to be a more successful delivery service than Amazon Prime Air in the highly competitive delivery market.
 
 </table>
