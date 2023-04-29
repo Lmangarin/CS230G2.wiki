@@ -77,11 +77,44 @@ integrating an existing technology i.e. drone with home delivery, and as
 a result we were able to develop a more efficient form of the home
 delivery service. 
 
-## What are the values we base are company upon? 
-NutriDrone is to be a company that people trust and rely on, providing a
-service that enhances their lives and promotes healthy living. We are
-committed to realizing this vision, and will continue to work tirelessly to
-make it a reality. 
+## External Opportunities
+ As a startup, Nutridrone has a lot of potential external opportunities
+to explore that can help the company grow and expand its reach.
+Here are a few ideas:
+1. Partner with healthcare providers: Nutridrone can partner
+with healthcare providers to deliver meals and food
+supplements to patients who are unable to leave their
+homes. This could include elderly patients, patients with
+disabilities, or patients who are recovering from surgery or
+illness.
+2. Collaborate with government agencies: Nutridrone can
+collaborate with government agencies to provide disaster
+relief and emergency aid. Drones can be used to quickly
+deliver food and supplies to areas that are difficult to access
+during emergencies, such as floods, earthquakes, or
+wildfires.
+3. Target remote areas: Nutridrone can target remote areas
+where access to fresh and healthy food is limited. This could
+include rural areas or areas that are geographically isolated,
+such as islands or mountainous regions.
+4. Expand into new markets: Nutridrone can expand into new
+markets by partnering with local restaurants and food
+producers. This would allow the company to offer a wider
+variety of food options to its customers, while also
+supporting local businesses.
+5. Partner with event organizers: Nutridrone can partner with
+event organizers to provide food and beverages to attendees.
+This could include outdoor concerts, festivals, or sporting
+events.
+6. Offer meal plans: Nutridrone can offer meal plans that are
+customized to meet the nutritional needs of its customers.
+This could include meal plans for athletes, people with
+dietary restrictions, or people who are trying to lose weight.
+7. Collaborate with schools: Nutridrone can collaborate with
+schools to provide healthy meals and snacks to students.
+This would help promote healthy eating habits among young
+people, while also providing a new revenue stream for the
+company.
 
 
 
