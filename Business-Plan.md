@@ -82,11 +82,8 @@ wildfires.
 where access to fresh and healthy food is limited. This could
 include rural areas or areas that are geographically isolated,
 such as islands or mountainous regions.
-4. Expand into new markets: Nutridrone can expand into new
-markets by partnering with local restaurants and food
-producers. This would allow the company to offer a wider
-variety of food options to its customers, while also
-supporting local businesses.
+4. Expand into new markets: To offer customers a greater selection of food options while also supporting local businesses, Nutridrone could expand into new markets by partnering with local restaurants and food producers, like Doordash.
+Doordash: https://www.doordash.com/
 5. Partner with event organizers: Nutridrone can partner with
 event organizers to provide food and beverages to attendees.
 This could include outdoor concerts, festivals, or sporting
