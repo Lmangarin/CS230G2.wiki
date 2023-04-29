@@ -20,11 +20,21 @@
 
 ## Reduce delivery costs by 30% by implementing cost-saving measures
 
-•Use software to help plan the most efficient routes. This can help reduce fuel consumption, travel time, and overall delivery costs.
+* Use software to help plan the most efficient routes. This can help reduce fuel consumption, travel time, and overall delivery costs.
 
-• Evaluate different fuel options, such as electric or hybrid drone, to identify opportunities to reduce fuel costs.
+* Evaluate different fuel options, such as electric or hybrid drone, to identify opportunities to reduce fuel costs.
 
-• Reduce the cost of packaging, and other supplies, ultimately reducing the overall cost of production and delivery.
+* Reduce the cost of packaging, and other supplies, ultimately reducing the overall cost of production and delivery.
+### Experimentation
+
+Objective: Conduct a customer satisfaction survey to identify areas of improvement and implement necessary changes to enhance the overall NutriDrone experience.
+
+Hypothesis: Implementing changes based on customer feedback will increase the number of positive customer reviews on social media platforms
+
+Method: Use Google Forms or SurveyMonkey to create a detailed customer satisfaction survey, including questions about specific aspects of the NutriDrone experience. 
+
+Expected Outcome: We expect to see a significant increase in the number of positive reviews after implementing changes based on customer feedback.
+
 
 ## Increase positive customer reviews by 60% on social media platforms by the end of the quarter
 
