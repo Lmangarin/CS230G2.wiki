@@ -54,7 +54,6 @@ Being a computer science graduate from California State University of East Bay. 
         <td>
             <b>Tony Huang</b> is one of the four cofounders of NutriDrone, a leading food delivery startup that leverages drone technology to provide fast and efficient delivery to customers. With a background in computer science and extensive customer service experience, Tony has been instrumental in driving the growth of Nutridrone since its inception. Tony earned his Bachelor of Science in Computer Science from California State University, East Bay, where he developed a deep understanding of programming and software development.
 
-        </td>
-    </tr>
+     
 
 </table>
