@@ -1,8 +1,58 @@
 [Business Plan]()
-# Vision Statement
 
-Business Plan
-Long Term Vision: What are our goals?
+## NutriDrone
+
+Nutridrone is a food delivery service startup that aims to revolutionize
+the way food is delivered to customers. We are introducing a new
+concept of delivering food via drones, which will make the process
+faster and more efficient. Our mission is to provide customers with
+healthy, nutritious, and delicious meals, while also reducing delivery
+times and minimizing our carbon footprint.
+Our target market is health-conscious individuals, families, and couples
+who want to eat nutritious meals but don't have the time or knowledge
+to plan and prepare them. We also cater to people with specific dietary
+needs, such as vegans, vegetarians, and those with food allergies or
+intolerances. Our target market also includes those who value speed
+and efficiency in their food delivery.
+We offer a variety of meal plans to choose from, including vegetarian,
+vegan, low-carb, and gluten-free options. Customers can select their
+preferred meal plan and the number of servings they require, and we
+will deliver the pre-portioned ingredients and recipe cards to their
+doorstep via drones. Our meals are designed by professional chefs and
+nutritionists, ensuring that they are both delicious and healthy. 
+
+## How is NutriDrone Different? 
+NutriDrone, as a company delivering food supplements and meal kits
+through drones, can be different from other companies in several ways:
+1. Faster delivery: NutriDrone's delivery system, which utilizes drones,
+can potentially provide faster delivery times compared to traditional
+delivery methods. This can be a significant advantage for timesensitive deliveries, such as meal kits that need to be delivered
+quickly.
+2. Cost-effective: Drones are generally considered to be a costeffective method of delivery as they require less fuel and manpower
+compared to traditional delivery methods. This can translate to
+lower delivery costs for customers, making NutriDrone a more
+attractive option for price-conscious consumers.
+3. Increased accessibility: NutriDrone's delivery system can potentially
+reach more remote and hard-to-reach locations compared to
+traditional delivery methods. This can be a significant advantage for
+customers who live in rural areas or places that are difficult to
+access.
+4. Environmental sustainability: NutriDrone's delivery system can
+potentially reduce the company's carbon footprint compared to
+traditional delivery methods. This can appeal to environmentally conscious consumers who prefer companies that prioritize
+sustainability.
+5. Customization: NutriDrone's delivery system can potentially allow
+for greater customization of orders compared to traditional delivery
+methods. This can be an advantage for customers who have
+specific dietary requirements or preferences.
+Overall, NutriDrone's delivery system utilizing drones can provide a
+unique and differentiated delivery option compared to traditional
+delivery methods. Its potential advantages such as faster delivery, cost effectiveness, increased accessibility, environmental sustainability, and
+customization can make it an attractive option for consumers.
+  
+## Long Term Vision Statement
+
+## Our Goals
 At NutriDrone, our long-term vision is to revolutionize the way people access their daily essentials, such as food, nutritional supplements, and medicines. We envision a future where our drone delivery service has become an integral part of people’s lives, providing a fast, efficient, and contactless way to receive high-quality products.
 As we continue to grow and expand our services, we see ourselves becoming the go-to choice for health-conscious individuals who prioritize convenience and quality. Our aim is to establish NutriDrone as a leading player in the home delivery market, leveraging our technology and expertise to provide a superior customer experience.
 We envision a future where NutriDrone has a global presence, operating in multiple countries and regions, with a loyal and growing customer base. We aim to continuously innovate and improve our services, leveraging emerging technologies such as AI and machine learning to optimize our operations and enhance our customer experience.
@@ -15,6 +65,23 @@ NutriDrone is to be a company that people trust and rely on, providing a service
 Where did the idea come from?
 We developed the idea of NutriDrone together in a meeting. We realized that the demand for home delivery has increased significantly over the past few years due to busy lifestyles and the convenience of shopping online. With the onset of the COVID-19 pandemic, more and more people have been hesitant to leave their homes, leading to an increase in demand for contactless delivery services. So we thought of integrating an existing technology i.e. drone with home delivery, and as a result we were able to develop a more efficient form of the home delivery service.
 
+## Where did the idea come from?
+
+We developed the idea of NutriDrone together in a meeting. We realized
+that the demand for home delivery has increased significantly over the
+past few years due to busy lifestyles and the convenience of shopping
+online. With the onset of the COVID-19 pandemic, more and more
+people have been hesitant to leave their homes, leading to an increase
+in demand for contactless delivery services. So we thought of
+integrating an existing technology i.e. drone with home delivery, and as
+a result we were able to develop a more efficient form of the home
+delivery service. 
+
+## What are the values we base are company upon? 
+NutriDrone is to be a company that people trust and rely on, providing a
+service that enhances their lives and promotes healthy living. We are
+committed to realizing this vision, and will continue to work tirelessly to
+make it a reality. 
 
 
 
