@@ -35,6 +35,16 @@
 •Monitor and analyze customer feedback to identify areas of improvement and act on implementing changes accordingly.
 
 
+## Priorities
+
+Achieve a 50% increase in weekly meal kit sales by the end of year 3 should be the top priority as it is a goal that can have a significant impact on the company's revenue and growth. This goal is specific, measurable, achievable, relevant, and time-bound (SMART) and can be tracked easily.
+
+Reduce delivery costs by 30% by implementing cost-saving measures such as alternative fuel and energy-efficient vehicles in one year should be the second priority. This goal is important for long-term sustainability and profitability, but may take longer to achieve than the first goal.
+
+Increase operational efficiency by 50% by optimizing our supply chain and inventory management in the next 3 years should be the third priority. This goal is also important for long-term success, but may not have an immediate impact on revenue and growth.
+
+Increase positive customer reviews by 60% on social media platforms in the next 5 years should be the last priority. While customer satisfaction is important, this goal is more difficult to measure and may not have a direct impact on revenue and growth. It is still an important long-term goal, but may not be as pressing as the other objectives.
+
 
 
 
