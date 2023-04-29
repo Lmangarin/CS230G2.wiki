@@ -114,7 +114,7 @@ Objective: Increase positive customer reviews by 60% on social media platforms b
 
 Key Result: Monitor and analyze customer feedback to identify areas of improvement and act on implementing changes accordingly.
 
-**Our Competition**
+## Our Competition
 
 Amazon Prime Air and NutriDrone are two companies that are involved in the delivery of products using unmanned aerial vehicles (UAVs), commonly known as drones. While both companies share some similarities in their delivery model, there are also some differences in their approach. Amazon Prime Air is a delivery service offered by Amazon that uses drones to deliver packages to customers. The company has been testing its delivery service since 2013 and has made significant progress in the development of its drones. The drones used by Amazon Prime Air are designed to fly at altitudes of up to 400 feet and carry packages weighing up to five pounds. Amazon aims to use its delivery service to offer same-day delivery to customers, thereby reducing delivery times and improving customer satisfaction.
 NutriDrone, on the other hand, is a startup company that delivers food supplements and meal kits through drones. The company aims to offer a fast, convenient, and reliable delivery service to its customers. NutriDrone's drones are designed to carry small packages weighing up to two pounds and fly at low altitudes to ensure the safety of people and property.
