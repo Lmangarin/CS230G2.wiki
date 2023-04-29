@@ -137,7 +137,7 @@ In conclusion, while both Amazon Prime Air and NutriDrone are involved in the de
             <img src="https://github.com/Vexana/CS230G2/blob/main/chair/KT.png?raw=true" alt="Nathan" width="300" />
         </td>
         <td>
-            <b>Kartik Tripathi</b> is a dynamic computer science major who has made a name for himself in the world of technology and business. After completing his high school education, Kartik decided to pursue a degree in computer science. He attended CSU East Bay, where he excelled in his studies and quickly became known for his innovative ideas and leadership skills. During his time in college, Kartik also participated in several coding competitions and hackathons, where he showcased his programming prowess and won several awards.​
+            <b>Kartik Tripathi</b> is a dynamic computer science major who has made a name for himself in the world of technology and business. After completing his high school education, Kartik decided to pursue a degree in computer science. He attended CSU East Bay, where he excelled in his studies and quickly became known for his innovative ideas and leadership skills. During his time in college, Kartik also participated in several coding competitions and hackathons, where he showcased his programming prowess and won several awards.​He is currently serving as CEO of NutriDrone
         </td>
     </tr>
     <tr>
