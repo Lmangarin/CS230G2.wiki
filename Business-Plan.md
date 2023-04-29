@@ -117,7 +117,22 @@ schools to provide healthy meals and snacks to students.
 This would help promote healthy eating habits among young
 people, while also providing a new revenue stream for the
 company.
+## Strategy
+Objective: Achieving a 50% increase in sales by year 3.
 
+Key Result: Expand our service to new locations to serve more customers.
+
+Objective: Increase operational efficiency by 50%. 
+
+Key Result: Use route optimization software to identify the most efficient routes for its drones to take when delivering food supplements and meal kits.
+
+Objective: Reduce delivery costs by 30% by implementing cost-saving measures.
+
+Key Result: Evaluate different fuel options, such as electric or hybrid drone, to identify opportunities to reduce fuel costs. 
+
+Objective: Increase positive customer reviews by 60% on social media platforms by the end of the quarter.
+
+Key Result: Monitor and analyze customer feedback to identify areas of improvement and act on implementing changes accordingly.
 
 
 
