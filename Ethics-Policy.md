@@ -13,6 +13,10 @@ As a responsible and dedicated organization, we pledge to uphold the following p
 
 * Integrity: We value honesty and ethical conduct in all our business dealings. Our company is built on a foundation of trust and commitment to doing what's right for our clients.
 
+* Data Privacy: We take our clients' data privacy seriously and are committed to protecting their personal and medical information. We adhere to strict data privacy policies and regulations to ensure that our clients' information is secure and confidential. We prioritize transparency in how we handle client data and are dedicated to being responsible custodians of their information.
+
+* Eco-friendly: By prioritizing eco-friendly practices and values, Our company can not only reduce its environmental impact but also appeal to customers who are increasingly concerned about sustainability and ethical consumption.
+
 By adhering to these core principles, we at NutriDrone can continually improve and grow as an organization, offering exceptional services to those who rely on us. Straying from these values would compromise our ability to foster meaningful relationships with our clients and deliver the specialized diet food they require. At NutriDrone, our ultimate goal is to be a reliable and respected company that empowers clients to manage their health through quality nutrition and innovative delivery solutions.
 
 # Board Members
