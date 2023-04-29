@@ -25,15 +25,18 @@
 * Evaluate different fuel options, such as electric or hybrid drone, to identify opportunities to reduce fuel costs.
 
 * Reduce the cost of packaging, and other supplies, ultimately reducing the overall cost of production and delivery.
+
 ### Experimentation
 
-Objective: Conduct a customer satisfaction survey to identify areas of improvement and implement necessary changes to enhance the overall NutriDrone experience.
+Objective: Reduce delivery costs by 30% by implementing cost-saving measures
 
-Hypothesis: Implementing changes based on customer feedback will increase the number of positive customer reviews on social media platforms
+Hypothesis: Implementing cost-saving measures such as alternative fuel and energy-efficient vehicles will result in a 30% reduction in delivery costs.
 
-Method: Use Google Forms or SurveyMonkey to create a detailed customer satisfaction survey, including questions about specific aspects of the NutriDrone experience. 
+Method: Nutridrone will begin by identifying the current cost of delivery per order. We will then analyze different cost-saving measures, such as alternative fuel options and energy efficient vehicles, to determine which options will provide the most significant reduction in delivery costs. Once the cost-saving measures have been implemented, Nutridrone will track and monitor delivery costs over the next year, comparing the results to the pre-implementation data.
 
-Expected Outcome: We expect to see a significant increase in the number of positive reviews after implementing changes based on customer feedback.
+Expected Outcome: The expected outcome of implementing cost-saving measures such as alternative fuel and energy-efficient vehicles is a reduction in delivery costs by 30%. This reduction will not only benefit Nutridrone's bottom line, but it will also allow the company to provide more affordable meal kit options to its customers. 
+
+
 
 
 ## Increase positive customer reviews by 60% on social media platforms by the end of the quarter
@@ -43,6 +46,16 @@ Expected Outcome: We expect to see a significant increase in the number of posit
 •Promote our company by sharing positive reviews on social media platforms in our website, newsletter and other channels.
 
 •Monitor and analyze customer feedback to identify areas of improvement and act on implementing changes accordingly.
+
+## Experimentation
+
+Objective: Conduct a customer satisfaction survey to identify areas of improvement and implement necessary changes to enhance the overall NutriDrone experience.
+
+Hypothesis: Implementing changes based on customer feedback will increase the number of positive customer reviews on social media platforms
+
+Method: Use Google Forms or SurveyMonkey to create a detailed customer satisfaction survey, including questions about specific aspects of the NutriDrone experience. 
+
+Expected Outcome: We expect to see a significant increase in the number of positive reviews after implementing changes based on customer feedback.
 
 
 ## Priorities
