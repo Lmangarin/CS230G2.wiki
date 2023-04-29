@@ -5,4 +5,4 @@ Item 2: [[Cultural Policy]]
 
 Item 3: [[Ethics Policy]]
 
-Item 4; [[Experimentation & Priorities]]
+Item 4: [[Experimentation & Priorities]]
