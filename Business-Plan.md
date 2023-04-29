@@ -47,5 +47,14 @@ We developed the idea of NutriDrone together in a meeting. We realized that the 
 Being a computer science graduate from California State University of East Bay. Lyca have completed internships at companies like Adobe, focusing on UX/UI design, where Lyca gained valuable experience in the tech industry. Prior to co-founding NutriDrone, Lyca worked as a software engineer at NVIDIA, contributing to the development of innovative software solutions. and user interfaces for cutting-edge graphics technology. With a strong background in both technical and creative fields, Lyca excels at crafting engaging web experiences and fostering effective collaboration in her role at NutriDrone.         
       </td>
    </tr>
+ <tr>
+        <td width="100px">
+            <img src="https://github.com/Vexana/CS230G2/blob/main/chair/nathan.png" alt="Nathan" width="200" />
+        </td>
+        <td>
+            <b>Tony Huang</b> is one of the four cofounders of NutriDrone, a leading food delivery startup that leverages drone technology to provide fast and efficient delivery to customers. With a background in computer science and extensive customer service experience, Tony has been instrumental in driving the growth of Nutridrone since its inception. Tony earned his Bachelor of Science in Computer Science from California State University, East Bay, where he developed a deep understanding of programming and software development.
+
+        </td>
+    </tr>
 
 </table>
