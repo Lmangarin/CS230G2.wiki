@@ -51,9 +51,10 @@ Expected Outcome: The expected outcome of implementing cost-saving measures such
 
 Objective: Conduct a customer satisfaction survey to identify areas of improvement and implement necessary changes to enhance the overall NutriDrone experience.
 
-Hypothesis: Implementing changes based on customer feedback will increase the number of positive customer reviews on social media platforms
+Hypothesis: Implementing changes based on customer feedback will increase the number of positive customer reviews on social media platforms such as
+Instagrams, Facebook, Twitter, Twitch TV, etc..
 
-Method: Use Google Forms or SurveyMonkey to create a detailed customer satisfaction survey, including questions about specific aspects of the NutriDrone experience. 
+Method: Use Google Forms or SurveyMonkey to create a detailed customer satisfaction survey, such as questions about specific aspects of the NutriDrone experience. 
 
 Expected Outcome: We expect to see a significant increase in the number of positive reviews after implementing changes based on customer feedback.
 
